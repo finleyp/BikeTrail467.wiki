@@ -9,7 +9,7 @@
 
 ## Anticipation of Growth Areas
 **Braedin H. :**  
-**Patton F. :**  
+**Patton F. :**  I expect to have a growth in app development in the Dart language using Flutter. I have some experience going through and working on android apps but have never wrote an app from scratch. This project will be a learning curve for me starting with a new environment and language. This project will require me to also learn how to work with the gps of a device to track the speed of the user and keep their location up to date which will be new for me completely.
 **Sam C. :**  
 
 # Project Design
@@ -21,4 +21,5 @@
 ## Anticipated Platform/Tooling
 
 # Relevant Ethical Principal
+
 ***
