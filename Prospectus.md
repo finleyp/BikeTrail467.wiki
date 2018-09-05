@@ -18,10 +18,37 @@
 ***
 ## Background
 
+Michigan's beauty is renowned for its wonderful woods and lakefronts, it houses many scenic views many of them with hiking and biking trails, due to Michigan's landscape many of the trails are not well marked and easily available to anyone that is not from the immediate area. Our app focuses to illuminate the trails to the app user. We are specifically looking to track the paved trails and roads that make for a memorable bike ride. Our app looks to track the trails, location, start, finish, and distance, also the statistics on the trail such as, a trail rating system. It will also keep track of user’s statistics such as miles biked and average speed. 
+
 ## Description of Intended Features/Backlog
+
+* Integration of mobile GPS(global positioning system)
+* Stats dashboard that updates frequently: location, average speed, instantaneous speed, mileage, time, control buttons(start, stop, pause)
+* Databank of of possible bike routes
+* User input of bike paths
+* Dashboard expansion of of stat tracking including miles tracked 
+* User account to keep things like miles rode
+* Users settings tab for switching between imperial and metric measurements
 
 ## Anticipated Platform/Tooling
 
+* Flutter environment uses the Dart language to write apps for both Android and IOS   
+* Android studio Version 3.1 with the Flutter extension and Dart extension to make the application
+* Databank to maintain and hold bike trails, we are still deciding on the platform
+* Undecided API for gps inclusion in the app
+* Undecided API for initial population of the trails
+* Local storage for personal information, distance traveled, trails rode on, average speed
+
 # Relevant Ethical Principal
+
+* 1.2 Avoid harm.
+* 1.6 Respect privacy.
+* 1.7 Honor confidentiality.
+* 2.1 Strive to achieve high quality in both the processes and products of professional work.
+* 2.2 Maintain high standards of professional competence, conduct, and ethical practice.
+* 2.4 Accept and provide appropriate professional review.
+* 2.9 Design and implement systems that are robustly and usably secure.
+* 4.1 Uphold, promote, and respect the principles of the Code.
+
 
 ***
