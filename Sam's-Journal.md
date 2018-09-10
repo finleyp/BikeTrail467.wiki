@@ -9,4 +9,7 @@ Worked on the prospectus.
 ### 9/9/2018 (3.0 hours):
 Installed Flutter and Android Studio. Completed the example application, watched some videos, and attempted to use the map_view plugin.
 
-# Total: 4.1 hours
+### 9/10/2018 (2.5 hours):
+Met with the group and got a working map using the map_view plugin.
+
+# Total: 6.6 hours
