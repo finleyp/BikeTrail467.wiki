@@ -7,7 +7,7 @@ Created Docs for Project Idea and Prospectus
 Worked on Prospectus
 
 ### 9/10/18(4.0 hour)  
-Setting up flutter/android studio
-Testing feasibility of maps api
-Group meeting
+Setting up flutter/android studio  
+Testing feasibility of maps api  
+Group meeting  
 # Total: 5.5 hours
