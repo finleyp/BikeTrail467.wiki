@@ -12,4 +12,7 @@ Installed Flutter and Android Studio. Completed the example application, watched
 ### 9/10/2018 (2.5 hours):
 Met with the group and got a working map using the map_view plugin.
 
-# Total: 6.6 hours
+### 9/10/2018 (0.5 hours):
+Figured out the issue with the interactive map.
+
+# Total: 7.1 hours
