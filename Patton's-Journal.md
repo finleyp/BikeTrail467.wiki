@@ -6,8 +6,13 @@ Created Docs for Project Idea and Prospectus
 ### 9/04/18(1.0 hours)
 Worked on Prospectus
 
-### 9/10/18(4.0 hour)  
+### 9/10/18(4.0 hours)  
 Setting up flutter/android studio  
 Testing feasibility of maps api  
 Group meeting  
-# Total: 5.5 hours
+
+### 9/11/18(2.5 hours)
+implemented map_view extension for dart
+Created branch feasibility and uploaded main.dart
+commented main.dart to make more clear on how map_view works
+# Total: 9.0 hours
