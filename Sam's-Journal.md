@@ -15,4 +15,7 @@ Met with the group and got a working map using the map_view plugin.
 ### 9/10/2018 (0.5 hours):
 Figured out the issue with the interactive map.
 
-# Total: 7.1 hours
+### 9/12/2018 (3.0 hours):
+Tracked and traced user location on the map.
+
+# Total: 10.1 hours
