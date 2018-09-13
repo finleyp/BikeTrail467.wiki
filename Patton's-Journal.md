@@ -15,4 +15,11 @@ Group meeting
 implemented map_view extension for dart
 Created branch feasibility and uploaded main.dart
 commented main.dart to make more clear on how map_view works
-# Total: 9.0 hours
+
+### 9/12/18(3.0 hours)
+group meeting
+Pushed to main branch
+Worked on drawing polylines based off location change
+created google doc for feasibility study
+
+# Total: 11.0 hours
