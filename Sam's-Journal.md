@@ -18,4 +18,7 @@ Figured out the issue with the interactive map.
 ### 9/12/2018 (3.0 hours):
 Tracked and traced user location on the map.
 
-# Total: 10.1 hours
+### 9/12/2018 (2.5 hours):
+Improved tracing and added a start/stop button.
+
+# Total: 12.6 hours
