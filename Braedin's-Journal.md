@@ -10,4 +10,10 @@ Worked on the prospectus.
 Installed Flutter and Android Studio.
 Met with the group and got a working map using the map_view plugin.
 
-# Total: 4.3 hours
+### 9/12/18(3.0 hours)
+
+group meeting Pushed to main branch Worked on drawing polylines based off location change created google doc for feasibility study
+
+### 9/16/18(.0 hours)
+
+# Total: 7.3 hours
