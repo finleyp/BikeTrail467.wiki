@@ -30,7 +30,7 @@ When a user opens the app public trails in their area will load into the map fro
 
 The development of the mobile application will be done in Android Studio using the Flutter and Dart extensions. The application will be written in the Dart language. The main file will have two sections one that will host all the classes and functions written for the Bike Trail mobile app. This  code will be what draws polylines to the map, saves and loads trails into local storage and the rest of the back end of the app. The other part of the main file will be a widget class. The widget class is the front end of the app and will determine what the user will see and be able to interact with.
 
-## Non-Trivial requirement
+## Non-Trivial Requirement
 
 ### Map
 
@@ -39,6 +39,9 @@ The main requirement of this application is going to be a map UI that shows the 
 ## Storyboards
 
 The application will be made up of three main activities. The initial activity will be a dashboard that will show the current speed along with other useful statistics. There will be two buttons that navigate to the map and saved trails.
+
+
+![Story Board](https://drive.google.com/open?id=1uNGi_jw8B7466BsNxSJ5_fA7EANIXW5i)
 
 ### Map Activity
 
