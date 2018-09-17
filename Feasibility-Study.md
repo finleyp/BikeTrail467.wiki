@@ -51,7 +51,7 @@ The application will be made up of three main activities. The initial activity w
 
 The following picture is an examples of a route that would be displayed to a user when they open the map activity. 
 
-[[screenshots/map1.png]]
+[[screenshots/sidebysidemaps.PNG]]
 
 ## Division of Labor
 
