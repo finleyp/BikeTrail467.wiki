@@ -22,9 +22,13 @@ The repository for Bike Trails applications code will be held on a GitHub reposi
 
 The current structure of the database for our Bike Trails application will be a two table system. The main table will host a list of trails with information about it, such as seen in figure one. The second table will hold the GPS coordinates of the trails. The UI will load bike trails based off the users gps location and then when the user selects a bike trail an internal query will run and find the bike trail on the second table and download the coordinates  to local memory.
 
+[[screenshots/database.png]]
+
 ## System Organization
 
 When a user opens the app public trails in their area will load into the map from the AWS database. Once they track a trail, all the trail data will be stored locally on the phone. Users will also have the option to share their trails publicly, at this point the trail data would be uploaded to the AWS server.
+
+[[screenshots/sketch.png]]
 
 ## Development
 
@@ -35,6 +39,9 @@ The development of the mobile application will be done in Android Studio using t
 ### Map
 
 The main requirement of this application is going to be a map UI that shows the routes of all the trails in the area along with tracking trails during a bike ride. In order to track trails we will be periodically taking the gps coordinates of the user’s phone and drawing a trail along these points. We will use an algorithm of our own design in order to control how often we pull the user’s gps location based on the speed they are moving. This will allow us to make more detailed lines on the map when a user is moving at higher speeds, but also not pull too many points when a user is moving slowly.
+
+[[screenshots/map1.png]] [[screenshots/map2.png]]
+
 
 ## Storyboards
 
