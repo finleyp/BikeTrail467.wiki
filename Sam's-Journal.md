@@ -21,4 +21,10 @@ Tracked and traced user location on the map.
 ### 9/12/2018 (2.5 hours):
 Improved tracing and added a start/stop button.
 
-# Total: 12.6 hours
+### 9/15/2018 (0.5 hours):
+Started working on the feasibility document.
+
+### 9/16/2018 (3.5 hours):
+Met with the group and finished the feasibility document and slides.
+
+# Total: 16.6 hours

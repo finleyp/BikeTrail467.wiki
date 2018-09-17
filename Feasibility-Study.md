@@ -22,9 +22,13 @@ The repository for Bike Trails applications code will be held on a GitHub reposi
 
 The current structure of the database for our Bike Trails application will be a two table system. The main table will host a list of trails with information about it, such as seen in figure one. The second table will hold the GPS coordinates of the trails. The UI will load bike trails based off the users gps location and then when the user selects a bike trail an internal query will run and find the bike trail on the second table and download the coordinates  to local memory.
 
+[[screenshots/database.png]]
+
 ## System Organization
 
 When a user opens the app public trails in their area will load into the map from the AWS database. Once they track a trail, all the trail data will be stored locally on the phone. Users will also have the option to share their trails publicly, at this point the trail data would be uploaded to the AWS server.
+
+[[screenshots/sketch.png]]
 
 ## Development
 
@@ -41,11 +45,13 @@ The main requirement of this application is going to be a map UI that shows the 
 The application will be made up of three main activities. The initial activity will be a dashboard that will show the current speed along with other useful statistics. There will be two buttons that navigate to the map and saved trails.
 
 
-![Story Board][[(https://drive.google.com/file/d/1uNGi_jw8B7466BsNxSJ5_fA7EANIXW5i/view?usp=sharing)]]
+[[screenshots/storyboard.png]]
 
 ### Map Activity
 
-The following two pictures are examples of routes that would be displayed to a user when they open the map activity. 
+The following picture is an examples of a route that would be displayed to a user when they open the map activity. 
+
+[[screenshots/map1.png]]
 
 ## Division of Labor
 
