@@ -40,7 +40,7 @@ The development of the mobile application will be done in Android Studio using t
 
 The main requirement of this application is going to be a map UI that shows the routes of all the trails in the area along with tracking trails during a bike ride. In order to track trails we will be periodically taking the gps coordinates of the user’s phone and drawing a trail along these points. We will use an algorithm of our own design in order to control how often we pull the user’s gps location based on the speed they are moving. This will allow us to make more detailed lines on the map when a user is moving at higher speeds, but also not pull too many points when a user is moving slowly.
 
-[[screenshots/map1.png]] 
+[[(screenshots/map1.png)]]
 
 ## Storyboards
 
