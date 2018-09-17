@@ -49,7 +49,7 @@ The application will be made up of three main activities. The initial activity w
 
 ### Map Activity
 
-The following picture is an examples of a route that would be displayed to a user when they open the map activity. 
+The following two pictures are examples of routes that would be displayed to a user when they open the map activity.  
 
 [[screenshots/sidebysidemaps.PNG]]
 
