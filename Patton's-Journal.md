@@ -12,14 +12,18 @@ Testing feasibility of maps api
 Group meeting  
 
 ### 9/11/18(2.5 hours)
-implemented map_view extension for dart
+Implemented map_view extension for dart
 Created branch feasibility and uploaded main.dart
-commented main.dart to make more clear on how map_view works
+Commented main.dart to make more clear on how map_view works
 
 ### 9/12/18(3.0 hours)
-group meeting
+Group meeting
 Pushed to main branch
 Worked on drawing polylines based off location change
-created google doc for feasibility study
+Created google doc for feasibility study
 
-# Total: 11.0 hours
+### 9/16/18(4 hours)
+Group meeting
+Worked on feasibility study
+
+# Total: 15.0 hours
