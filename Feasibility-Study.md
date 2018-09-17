@@ -41,7 +41,7 @@ The main requirement of this application is going to be a map UI that shows the 
 The application will be made up of three main activities. The initial activity will be a dashboard that will show the current speed along with other useful statistics. There will be two buttons that navigate to the map and saved trails.
 
 
-![Story Board](https://drive.google.com/file/d/1uNGi_jw8B7466BsNxSJ5_fA7EANIXW5i/view?usp=sharing)
+![Story Board][[(https://drive.google.com/file/d/1uNGi_jw8B7466BsNxSJ5_fA7EANIXW5i/view?usp=sharing)]]
 
 ### Map Activity
 
