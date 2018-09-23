@@ -14,6 +14,12 @@ Met with the group and got a working map using the map_view plugin.
 
 group meeting Pushed to main branch Worked on drawing polylines based off location change created google doc for feasibility study
 
-### 9/16/18(.0 hours)
+###9/16/2018 (3.5 hours):
 
-# Total: 7.3 hours
+Met with the group and finished the feasibility document and slides.
+
+###9/23/2018 (4 hours):
+
+worked on getting a location outside of mapView also met with Sam over Discord to further work on issue.
+
+# Total: 14.8 hours
