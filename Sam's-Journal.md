@@ -30,5 +30,8 @@ Met with the group and finished the feasibility document and slides.
 ### 9/16/2018 (3 hours):
 Used a new plugin to improve the line drawing on the map compared to the users current location.
 
+### 9/17/2018 (2.5 hours):
+Improved performance of line drawing during a meeting with our group.
 
-# Total: 19.6 hours
+
+# Total: 22.1 hours
