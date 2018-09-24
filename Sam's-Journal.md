@@ -27,4 +27,8 @@ Started working on the feasibility document.
 ### 9/16/2018 (3.5 hours):
 Met with the group and finished the feasibility document and slides.
 
-# Total: 16.6 hours
+### 9/16/2018 (3 hours):
+Used a new plugin to improve the line drawing on the map compared to the users current location.
+
+
+# Total: 19.6 hours
