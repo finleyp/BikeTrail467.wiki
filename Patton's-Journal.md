@@ -26,8 +26,12 @@ Created google doc for feasibility study
 Group meeting
 Worked on feasibility study
 
-### 9/25/18(3.5 hours)
+### 9/24/18(3.5 hours)  
 Group meeting
 Worked on save/load
 
-# Total: 18.5 hours
+### 9/25/18(2.5 hours)
+Worked on save and load functions
+researched future methods with async 
+
+# Total: 21.0 hours
