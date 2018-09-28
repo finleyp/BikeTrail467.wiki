@@ -23,15 +23,24 @@ Worked on drawing polylines based off location change
 Created google doc for feasibility study
 
 ### 9/16/18(4 hours)
-Group meeting
+Group meeting  
 Worked on feasibility study
 
 ### 9/24/18(3.5 hours)  
-Group meeting
+Group meeting  
 Worked on save/load
 
 ### 9/25/18(2.5 hours)
-Worked on save and load functions
+Worked on save and load functions  
 researched future methods with async 
+
+### 9/26/18(3 hours)  
+Researched different file save types more  
+Group discord meeting
+
+### 9/27/18(2 hours)  
+Created first attempt at Json save method  
+Failed converting polyline list with Json  
+
 
 # Total: 21.0 hours
