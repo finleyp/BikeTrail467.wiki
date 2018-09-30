@@ -46,4 +46,9 @@ Failed converting polyline list with Json
 Met with Professor Engelsma to discuss Json files and flutter/dart issues and work arounds  
 Created a working save function with Json files  
 
-# Total: 29.5 hours
+###9/29/18(2 hours)  
+Figured out how to get info out of map<k,v> where v was a nested map  
+Worked on load method  
+load method works without drawing lines  
+
+# Total: 31.5 hours
