@@ -42,5 +42,8 @@ Group discord meeting
 Created first attempt at Json save method  
 Failed converting polyline list with Json  
 
+### 9/28/18(3.5 hours)  
+Met with Professor Engelsma to discuss Json files and flutter/dart issues and work arounds  
+Created a working save function with Json files  
 
-# Total: 26.0 hours
+# Total: 29.5 hours
