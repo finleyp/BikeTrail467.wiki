@@ -33,5 +33,12 @@ Used a new plugin to improve the line drawing on the map compared to the users c
 ### 9/17/2018 (2.5 hours):
 Improved performance of line drawing during a meeting with our group.
 
+### 9/27/2018 (1 hours):
+Discussed the loading and saving with Patton.
 
-# Total: 22.1 hours
+### 10/1/2018 (5.5 hours):
+Worked on the unit conversions and built a settings menu.
+Met with the group and fixed a .gitignore issue that prevented us from sharing our projects without problems.
+
+
+# Total: 28.6 hours
