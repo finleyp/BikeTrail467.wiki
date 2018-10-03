@@ -40,5 +40,7 @@ Discussed the loading and saving with Patton.
 Worked on the unit conversions and built a settings menu.
 Met with the group and fixed a .gitignore issue that prevented us from sharing our projects without problems.
 
+### 10/2/2018 (0.4 hours):
+Figured out how to display saved polylines on the map when it opens.
 
-# Total: 28.6 hours
+# Total: 29.0 hours
