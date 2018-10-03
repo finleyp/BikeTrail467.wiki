@@ -43,4 +43,7 @@ Met with the group and fixed a .gitignore issue that prevented us from sharing o
 ### 10/2/2018 (0.4 hours):
 Figured out how to display saved polylines on the map when it opens.
 
-# Total: 29.0 hours
+### 10/3/2018 (5.0 hours):
+Worked on saving and loading multiple trails and naming trails. Also did an online meeting with the group to start the sprint one document.
+
+# Total: 34.0 hours
