@@ -51,4 +51,12 @@ Figured out how to get info out of map<k,v> where v was a nested map
 Worked on load method  
 load method works without drawing lines  
 
-# Total: 30.5 hours
+### 10/01/18(4 hours)  
+Group Meeting
+Fixed .gitignore with group  
+
+### 10/03/18(1 hour)  
+Group Discord voice chat
+Worked on Sprint One report  
+
+# Total: 37.5 hours
