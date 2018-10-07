@@ -48,7 +48,7 @@ One of the major issues that slowed down the progress of our team was the Gitign
 Overall, we were able to accomplish all of our sprint one goals and partly accomplish some of the goals for sprint two. Due to the new plugin that was used for getting the users location, it is no longer necessary to increase the accuracy of the gps and build an algorithm to determine the frequency of location updates during sprint two. Since we have now removed two goals from our next sprint we have more time to finish the trail saving goal. This also allows us to focus more on updating the UI and implementing the database.
 
 ## Update of burn down chart:  
-
+[[screenshots/Sprint1burndown.PNG]]
 
 
 
