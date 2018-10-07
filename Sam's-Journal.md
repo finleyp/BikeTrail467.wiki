@@ -27,4 +27,26 @@ Started working on the feasibility document.
 ### 9/16/2018 (3.5 hours):
 Met with the group and finished the feasibility document and slides.
 
-# Total: 16.6 hours
+### 9/16/2018 (3 hours):
+Used a new plugin to improve the line drawing on the map compared to the users current location.
+
+### 9/17/2018 (2.5 hours):
+Improved performance of line drawing during a meeting with our group.
+
+### 9/27/2018 (1 hours):
+Discussed the loading and saving with Patton.
+
+### 10/1/2018 (5.5 hours):
+Worked on the unit conversions and built a settings menu.
+Met with the group and fixed a .gitignore issue that prevented us from sharing our projects without problems.
+
+### 10/2/2018 (0.4 hours):
+Figured out how to display saved polylines on the map when it opens.
+
+### 10/3/2018 (5.0 hours):
+Worked on saving and loading multiple trails and naming trails. Also did an online meeting with the group to start the sprint one document.
+
+### 10/7/2018 (4.0 hours):
+Completed the save feature for multiple trails and worked on the presentation with the group.
+
+# Total: 38.0 hours

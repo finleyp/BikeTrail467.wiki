@@ -23,7 +23,32 @@ Worked on drawing polylines based off location change
 Created google doc for feasibility study
 
 ### 9/16/18(4 hours)
-Group meeting
+Group meeting  
 Worked on feasibility study
 
-# Total: 15.0 hours
+### 9/24/18(3.5 hours)  
+Group meeting  
+Worked on save/load
+
+### 9/25/18(2.5 hours)
+Worked on save and load functions  
+researched future methods with async 
+
+### 9/26/18(3 hours)  
+Researched different file save types more  
+Group discord meeting
+
+### 9/27/18(2 hours)  
+Created first attempt at Json save method  
+Failed converting polyline list with Json  
+
+### 9/28/18(3.5 hours)  
+Met with Professor Engelsma to discuss Json files and flutter/dart issues and work arounds  
+Created a working save function with Json files  
+
+### 9/29/18(2 hours)  
+Figured out how to get info out of map<k,v> where v was a nested map  
+Worked on load method  
+load method works without drawing lines  
+
+# Total: 30.5 hours
