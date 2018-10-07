@@ -46,4 +46,7 @@ Figured out how to display saved polylines on the map when it opens.
 ### 10/3/2018 (5.0 hours):
 Worked on saving and loading multiple trails and naming trails. Also did an online meeting with the group to start the sprint one document.
 
-# Total: 34.0 hours
+### 10/7/2018 (4.0 hours):
+Completed the save feature for multiple trails and worked on the presentation with the group.
+
+# Total: 38.0 hours
