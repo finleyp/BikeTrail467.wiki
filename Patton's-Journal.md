@@ -56,7 +56,11 @@ Group Meeting
 Fixed .gitignore with group  
 
 ### 10/03/18(1 hour)  
-Group Discord voice chat
+Group online meeting
 Worked on Sprint One report  
 
-# Total: 37.5 hours
+### 10/07/18(2 hour)
+Group online meeting
+Finished Sprint One report
+
+# Total: 38.5 hours
