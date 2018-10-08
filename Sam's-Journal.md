@@ -49,4 +49,7 @@ Worked on saving and loading multiple trails and naming trails. Also did an onli
 ### 10/7/2018 (4.0 hours):
 Completed the save feature for multiple trails and worked on the presentation with the group.
 
-# Total: 38.0 hours
+### 10/8/2018 (0.2 hours): 
+Created Milestone for sprint two with a few new issues.
+
+# Total: 38.2 hours
