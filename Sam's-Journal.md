@@ -33,6 +33,9 @@ Used a new plugin to improve the line drawing on the map compared to the users c
 ### 9/17/2018 (2.5 hours):
 Improved performance of line drawing during a meeting with our group.
 
+### 9/25/2018 (3.5 hours):
+Added a feature to the map_view plugin that will allow us to display static maps with paths.
+
 ### 9/27/2018 (1 hours):
 Discussed the loading and saving with Patton.
 
@@ -55,4 +58,4 @@ Created Milestone for sprint two with a few new issues.
 ### 10/9/2018 (2.5 hours):
 Created a list view of saved trails and changed map_view dependency to point to my GitHub repo.
 
-# Total: 40.7 hours
+# Total: 44.2 hours
