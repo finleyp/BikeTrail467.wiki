@@ -52,4 +52,7 @@ Completed the save feature for multiple trails and worked on the presentation wi
 ### 10/8/2018 (0.2 hours): 
 Created Milestone for sprint two with a few new issues.
 
-# Total: 38.2 hours
+### 10/9/2018 (2.5 hours):
+Created a list view of saved trails and changed map_view dependency to point to my GitHub repo.
+
+# Total: 40.7 hours
