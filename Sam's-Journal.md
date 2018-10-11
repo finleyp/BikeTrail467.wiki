@@ -58,4 +58,7 @@ Created Milestone for sprint two with a few new issues.
 ### 10/9/2018 (2.5 hours):
 Created a list view of saved trails and changed map_view dependency to point to my GitHub repo.
 
-# Total: 44.2 hours
+### 10/10/2018 (2.0 hours):
+Made the map open and then move to users current position. Worked on viewing map from saved trails list.
+
+# Total: 46.2 hours
