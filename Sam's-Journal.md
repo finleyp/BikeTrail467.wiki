@@ -61,4 +61,7 @@ Created a list view of saved trails and changed map_view dependency to point to 
 ### 10/10/2018 (2.0 hours):
 Made the map open and then move to users current position. Worked on viewing map from saved trails list.
 
-# Total: 46.2 hours
+### 10/15/2018 (3.0 hours):
+Met with the group to design a UI and troubleshoot some bugs.
+
+# Total: 49.2 hours
