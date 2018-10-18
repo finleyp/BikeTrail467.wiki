@@ -59,8 +59,17 @@ Fixed .gitignore with group
 Group online meeting
 Worked on Sprint One report  
 
-### 10/07/18(2 hour)
+### 10/07/18(2 hours)
 Group online meeting
 Finished Sprint One report
+
+### 10/15/18(3.5 hours)  
+Group Meeting  
+Worked on clearing bugs  
+
+### 10/17/18(1 hour)  
+Attempted to fix a bug that sam found a work around for  
+Looked into making buildFromJson more efficient
+
 
 # Total: 38.5 hours
