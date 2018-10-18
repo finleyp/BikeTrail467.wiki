@@ -72,4 +72,4 @@ Attempted to fix a bug that sam found a work around for
 Looked into making buildFromJson more efficient
 
 
-# Total: 38.5 hours
+# Total: 43 hours
