@@ -64,4 +64,7 @@ Made the map open and then move to users current position. Worked on viewing map
 ### 10/15/2018 (3.0 hours):
 Met with the group to design a UI and troubleshoot some bugs.
 
-# Total: 49.2 hours
+### 10/18/2018 (1.5 hours):
+Found a fix for the bug. Started making other improvents to map_view's staticMapProvider.
+
+# Total: 50.7 hours
