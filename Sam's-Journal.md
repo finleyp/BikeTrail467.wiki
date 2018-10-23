@@ -65,6 +65,12 @@ Made the map open and then move to users current position. Worked on viewing map
 Met with the group to design a UI and troubleshoot some bugs.
 
 ### 10/18/2018 (1.5 hours):
-Found a fix for the bug. Started making other improvents to map_view's staticMapProvider.
+Found a fix for the bug. Started making other improvements to map_view's staticMapProvider.
 
-# Total: 50.7 hours
+### 10/21/2018 (2.5 hours):
+Finished improvements to the staticMapProvider. We can now display markers and a path on the static map.
+
+### 10/22/2018 (2.0 hours):
+Met with the group and merged everything to master. Planned out the rest of the sprint responsibilities.
+
+# Total: 55.2 hours
