@@ -43,7 +43,7 @@ worked with UI to display units below numbers Proportionally with good spacing a
 ### 10/28/2018 (3.0 hours):
 worked on getting flutter versions corrected and worked on UI
 
-###10/28/2018 (4.0 hours):
+### 10/29/2018 (4.0 hours):
 worked on getting average speed working still showing 1/2 what it should and used car to test speed a few times.
 
 # Total: 19.6 hours
