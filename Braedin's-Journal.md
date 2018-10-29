@@ -28,6 +28,9 @@ Also did an online meeting with the group to start the sprint one document.
 ### 10/7/2018 (1.5 hours):
 online meeting with the group to finish the sprint one document and presentation.
 
+### 10/15/2018 (2.0 hours):
+research in to widget building and formatting
+
 ### 10/15/2018 (3.0 hours):
 Met with the group to design a UI and troubleshoot some bugs.
 
@@ -46,4 +49,4 @@ worked on getting flutter versions corrected and worked on UI
 ### 10/29/2018 (4.0 hours):
 worked on getting average speed working still showing 1/2 what it should and used car to test speed a few times.
 
-# Total: 34.6 hours
+# Total: 36.6 hours
