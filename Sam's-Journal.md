@@ -73,4 +73,10 @@ Finished improvements to the staticMapProvider. We can now display markers and a
 ### 10/22/2018 (2.0 hours):
 Met with the group and merged everything to master. Planned out the rest of the sprint responsibilities.
 
-# Total: 55.2 hours
+### 10/25/2018 (2.0 hours):
+Figured out the compatibility issue.
+
+### 10/28/2018 (3.0 hours):
+Due to the way that styling for static maps works, a more involved change was required to the map_view plugin. I think I have it working correctly now, but I need to test.
+
+# Total: 60.2 hours
