@@ -79,4 +79,7 @@ Figured out the compatibility issue.
 ### 10/28/2018 (3.0 hours):
 Due to the way that styling for static maps works, a more involved change was required to the map_view plugin. I think I have it working correctly now, but I need to test.
 
-# Total: 60.2 hours
+### 10/29/2018 (5.0 hours):
+Finished changes to the static map, implemented settings saving, and implemented, darkMode toggle.
+
+# Total: 65.2 hours
