@@ -82,4 +82,7 @@ Due to the way that styling for static maps works, a more involved change was re
 ### 10/29/2018 (5.0 hours):
 Finished changes to the static map, implemented settings saving, and implemented, darkMode toggle.
 
-# Total: 65.2 hours
+### 10/30/2018 (2.0 hours):
+Made improvements to the themes and static map style.
+
+# Total: 67.2 hours
