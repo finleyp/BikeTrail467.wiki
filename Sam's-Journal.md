@@ -85,4 +85,7 @@ Finished changes to the static map, implemented settings saving, and implemented
 ### 10/30/2018 (2.0 hours):
 Made improvements to the themes and static map style.
 
+### 10/31/2018 (3.0 hours):
+Met with group to merge and fix issues.
+
 # Total: 67.2 hours
