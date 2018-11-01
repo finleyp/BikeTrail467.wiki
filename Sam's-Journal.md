@@ -88,4 +88,7 @@ Made improvements to the themes and static map style.
 ### 10/31/2018 (3.0 hours):
 Met with group to merge and fix issues.
 
-# Total: 67.2 hours
+### 10/31/2018 (2.0 hours):
+Worked on updating the application dashboard to work correctly with the themes.
+
+# Total: 69.2 hours
