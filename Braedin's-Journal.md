@@ -52,4 +52,7 @@ worked on getting average speed working still showing 1/2 what it should and use
 ### 10/30/2018 (0.5):
 worked with calculating Average speed, changing required method functionality.
 
-# Total: 37.1 hours
+### 10/31/2018 (5.0):
+implemented changes to avespeed to handle standing still data points, met with patton and got caught up on his work with Firebase databse. met with team merged branches, worked on Firebase load with patton 
+
+# Total: 42.1 hours
