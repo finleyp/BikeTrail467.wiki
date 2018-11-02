@@ -96,4 +96,4 @@ Made improvements to the gui, implemented the timer, and added an additional set
 to toggle display of count, altitude, latitude, and longitude. Also fixed an issue with the static
 maps url character upper bound that is reached with long paths.
 
-# Total: 69.2 hours
+# Total: 72.3 hours
