@@ -91,4 +91,9 @@ Met with group to merge and fix issues.
 ### 10/31/2018 (2.0 hours):
 Worked on updating the application dashboard to work correctly with the themes.
 
+### 11/1/2018 (3.0 hours):
+Made improvements to the gui, implemented the timer, and added an additional settings option
+to toggle display of count, altitude, latitude, and longitude. Also fixed an issue with the static
+maps url character upper bound that is reached with long paths.
+
 # Total: 69.2 hours
