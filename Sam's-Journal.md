@@ -96,4 +96,7 @@ Made improvements to the gui, implemented the timer, and added an additional set
 to toggle display of count, altitude, latitude, and longitude. Also fixed an issue with the static
 maps url character upper bound that is reached with long paths.
 
-# Total: 72.3 hours
+### 11/2/2018 (2.5 hours):
+Created a dropdown in the saved trails list that will show the stats for a given trail. Made it display the change in altitude on a line graph for each trail.
+
+# Total: 74.8 hours
