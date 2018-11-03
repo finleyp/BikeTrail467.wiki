@@ -71,5 +71,30 @@ Worked on clearing bugs
 Attempted to fix a bug that sam found a work around for  
 Looked into making buildFromJson more efficient
 
+### 10/22/18 (2 hours)  
+Group Meeting  
+Merged things with master  
+Planned out rest of sprint 2
 
-# Total: 43 hours
+### 10/25/18(3 hours)
+Researched database information and how to implement it
+
+### 10/27/18(5 hours)
+Attempted to implement database to no avail. Issues with flutter and Firebase plugins  
+Researched alternative database issues  
+Found new plugin for Firebase 
+
+### 10/29/18 (5 hours)  
+Implemented Database  
+Got saving to the database working
+
+### 10/31/18 (4 hours)  
+Group Meeting  
+Merged to master  
+Fixed small database issues
+
+### 11/02/18 (3 hours)  
+Attempted to get load from database working right
+Issue involves not being able to get specific enough with queries  
+
+# Total: 65 hours
