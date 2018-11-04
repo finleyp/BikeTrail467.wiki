@@ -97,4 +97,9 @@ Fixed small database issues
 Attempted to get load from database working right
 Issue involves not being able to get specific enough with queries  
 
-# Total: 65 hours
+### 11/03/2018(1 hour)  
+Merged with master branch  
+Started work on the report for sprint 2
+
+
+# Total: 66 hours
