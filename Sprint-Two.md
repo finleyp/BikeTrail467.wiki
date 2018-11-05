@@ -62,6 +62,7 @@ Overall, we were able to complete all of out intended goals for sprint two. We w
 
 ## Update of burn down chart:
 
+[[screenshots/sprint2burndown.png]]
 
 ## Conclusion: 
 
@@ -105,6 +106,6 @@ In Sprint three we are looking forward to finishing the database, creating a use
 
 A look at our older UI (Top row) versus our new UI (Bottom Row).
 
-
+[[screenshots/UI photos-1.png]]
 
 
