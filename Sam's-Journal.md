@@ -99,4 +99,8 @@ maps url character upper bound that is reached with long paths.
 ### 11/2/2018 (2.5 hours):
 Created a dropdown in the saved trails list that will show the stats for a given trail. Made it display the change in altitude on a line graph for each trail.
 
-# Total: 74.8 hours
+### 11/4/2018 (5.0 hours):
+Met on discord with the group to finish our report and presentation.
+Implemented the distance traveled dashboard value and got all of the statistics over to the saved trails list.
+
+# Total: 79.8 hours
