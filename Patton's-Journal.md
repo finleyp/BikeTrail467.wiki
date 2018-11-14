@@ -101,5 +101,13 @@ Issue involves not being able to get specific enough with queries
 Merged with master branch  
 Started work on the report for sprint 2
 
+### 11/08/2018(4 hour)  
+Started building trails from db  
+Issues with points to location
 
-# Total: 66 hours
+### 11/12/2018(5 hour)  
+Able to build trails from db
+Fixed points issue
+Got stats working for trails from db
+
+# Total: 75 hours
