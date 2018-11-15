@@ -101,7 +101,7 @@ Created a dropdown in the saved trails list that will show the stats for a given
 
 ### 11/4/2018 (5.0 hours):
 Met on discord with the group to finish our report and presentation.
-Implemented the distance traveled dashboard value and got all of the statistics over to the saved trails list.
+Implemented the distance travelled dashboard value and got all of the statistics over to the saved trails list.
 
 ### 11/8/2018 (1.0 hours):
 Changed the map from displaying polylines to markers. A marker can be clicked to display the polyline and it's name. Clicking the polyline will hide the polyline. Clicking the name will open the saved trails list to the correct trail.
@@ -109,4 +109,10 @@ Changed the map from displaying polylines to markers. A marker can be clicked to
 ### 11/12/2018 (2.0 hours):
 Updated the saved trails list to display the units for each stat. Fixed the graph colouring. Added a timestamp to the selected points info.
 
-# Total: 82.8 hours
+### 11/14/2018 (5.0 hours):
+Met with group to work on the project. Ended up doing a redesign of a couple classes in order to better implement the bottom navigation bar.
+
+### 11/15/2018 (1.5 hours):
+Worked on fixing a bug that resulted from the redesign.
+
+# Total: 89.3 hours
