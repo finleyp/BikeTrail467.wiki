@@ -115,4 +115,7 @@ Met with group to work on the project. Ended up doing a redesign of a couple cla
 ### 11/15/2018 (1.5 hours):
 Worked on fixing a bug that resulted from the redesign.
 
-# Total: 89.3 hours
+### 11/18/2018 (5.0 hours):
+Finished the "make public" option for saving trails. Built the favourite trails from database function. Found and tried to fix a major bug.
+
+# Total: 94.3 hours
