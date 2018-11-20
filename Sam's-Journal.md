@@ -121,4 +121,7 @@ Finished the "make public" option for saving trails. Built the favourite trails 
 ### 11/19/2018 (7.5 hours):
 Fixed the view trail in list feature. Implemented the ride a trail feature and calculated remaining distance.
 
-# Total: 101.8 hours
+### 11/20/2018 (1.0 hours):
+Setup the front end for user sign in and sign out.
+
+# Total: 102.8 hours
