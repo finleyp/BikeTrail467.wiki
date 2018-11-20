@@ -118,4 +118,7 @@ Worked on fixing a bug that resulted from the redesign.
 ### 11/18/2018 (5.0 hours):
 Finished the "make public" option for saving trails. Built the favourite trails from database function. Found and tried to fix a major bug.
 
-# Total: 94.3 hours
+### 11/19/2018 (7.5 hours):
+Fixed the view trail in list feature. Implemented the ride a trail feature and calculated remaining distance.
+
+# Total: 101.8 hours
