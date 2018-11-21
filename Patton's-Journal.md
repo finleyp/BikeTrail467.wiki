@@ -110,4 +110,13 @@ Able to build trails from db
 Fixed points issue
 Got stats working for trails from db
 
-# Total: 75 hours
+### 11/19/2018(8 hours)
+Got user sign in working
+Changed levels of the db to support public and private trails
+Fixed flutter bug when upgrading flutter
+
+### 11/21/2018(4 hours)
+Fixed user sign in
+Created methods for user sign in to sync trails
+
+# Total: 87 hours
