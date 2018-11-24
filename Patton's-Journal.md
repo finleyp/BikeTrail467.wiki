@@ -109,6 +109,10 @@ Issues with points to location
 Able to build trails from db
 Fixed points issue
 Got stats working for trails from db
+### 11/14/2018(4 hours)  
+Met with group  
+Merged with master for db  
+Started user sign  
 
 ### 11/19/2018(8 hours)
 Got user sign in working
@@ -123,4 +127,4 @@ Created methods for user sign in to sync trails
 Fixed user sync methods  
 Fixed firebase_auth bug on log in  
 
-# Total: 89 hours
+# Total: 93 hours
