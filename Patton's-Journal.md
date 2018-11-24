@@ -115,8 +115,12 @@ Got user sign in working
 Changed levels of the db to support public and private trails
 Fixed flutter bug when upgrading flutter
 
-### 11/21/2018(4 hours)
-Fixed user sign in
-Created methods for user sign in to sync trails
+### 11/21/2018(4 hours)  
+Fixed user sign in  
+Created methods for user sign in to sync trails  
 
-# Total: 87 hours
+### 11/23/2018(2 hours)  
+Fixed user sync methods  
+Fixed firebase_auth bug on log in  
+
+# Total: 89 hours
