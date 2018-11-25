@@ -124,4 +124,7 @@ Fixed the view trail in list feature. Implemented the ride a trail feature and c
 ### 11/20/2018 (1.0 hours):
 Setup the front end for user sign in and sign out.
 
-# Total: 102.8 hours
+### 11/21/2018 (2.0 hours):
+Met with group to work on poster.
+
+# Total: 104.8 hours
