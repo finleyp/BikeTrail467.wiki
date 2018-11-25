@@ -61,9 +61,8 @@ Met on discord with the group to finish our report and presentation.
 ### 11/11/2018(3.0 hours):
 implemented navigation bar per sam's suggestion and source 
 
-### 11/14/2018 (3.0 hours):
+### 11/14/2018 (4.0 hours):
 Met with group to work on the project. Ended up doing a redesign of a couple classes in order to better implement the bottom navigation bar.
-11/15/2018 (1.5 hours):
 
 ### 11/21/2018(3.5 hours):
 met with group to decide poster content, after stayed in meeting with Patton to look at some Google login content 
@@ -76,4 +75,4 @@ finished poster  and met with group to finalize poster work on report.
 
 
 
-# Total: 56.6 hours
+# Total: 57.6 hours
