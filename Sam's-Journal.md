@@ -127,4 +127,7 @@ Setup the front end for user sign in and sign out.
 ### 11/21/2018 (2.0 hours):
 Met with group to work on poster.
 
-# Total: 104.8 hours
+### 11/25/2018 (6.5 hours):
+Worked on fixing bugs, and met with group to work on poster, write up, and slides.
+
+# Total: 111.3 hours
