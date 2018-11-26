@@ -130,4 +130,7 @@ Met with group to work on poster.
 ### 11/25/2018 (6.5 hours):
 Worked on fixing bugs, and met with group to work on poster, write up, and slides.
 
-# Total: 111.3 hours
+### 11/26/2018 (3.5 hours):
+Fixed all known bugs.
+
+# Total: 114.8 hours
