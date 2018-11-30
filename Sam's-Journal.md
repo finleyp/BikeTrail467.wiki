@@ -133,4 +133,7 @@ Worked on fixing bugs, and met with group to work on poster, write up, and slide
 ### 11/26/2018 (3.5 hours):
 Fixed all known bugs.
 
-# Total: 114.8 hours
+### 11/28/2018 (3.0 hours):
+Met with group to work on play store publishing and found a bug.
+
+# Total: 117.8 hours
