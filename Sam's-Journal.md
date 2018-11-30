@@ -136,4 +136,7 @@ Fixed all known bugs.
 ### 11/28/2018 (3.0 hours):
 Met with group to work on play store publishing and found a bug.
 
-# Total: 117.8 hours
+### 11/30/2018 (2.0 hours):
+Fixed all final known bugs, should be good to ship
+
+# Total: 119.8 hours
