@@ -73,6 +73,12 @@ worked on poster.
 ### 11/25/2018(hours):
 finished poster  and met with group to finalize poster work on report.
 
+### 11/28/2018 (3.0 hours):
+Met with group to work on play store publishing.
+
+### 12/05/2018 (2.0 hours):
+Met with group to publish to play store.
 
 
-# Total: 57.6 hours
+
+# Total: 62.6 hours
