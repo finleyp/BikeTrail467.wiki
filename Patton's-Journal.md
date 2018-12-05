@@ -109,6 +109,7 @@ Issues with points to location
 Able to build trails from db
 Fixed points issue
 Got stats working for trails from db
+
 ### 11/14/2018(4 hours)  
 Met with group  
 Merged with master for db  
@@ -127,12 +128,23 @@ Created methods for user sign in to sync trails
 Fixed user sync methods  
 Fixed firebase_auth bug on log in  
 
-### 11/25/2018(3 hours)
+### 11/23/2018(3 hours)
 Bug fixes
 
-### 11/ /2018( hours)
+### 11/25/2018(6 hours)
 Group meeting  
-Worked on sprint 3 report
-Worked on spring 3 slides
+Worked on Sprint 3 report
+Worked on sprint 3 slides  
+Worked on Poster
 
-# Total: 96 hours
+
+### 12/03/2018(3 hours)
+Meet with group
+Published to playstore
+
+### 12/05/2018(1.5 hours)
+Meet with group 
+Worked on lightning slides
+Went over plan for project day
+
+# Total: 106.5 hours
