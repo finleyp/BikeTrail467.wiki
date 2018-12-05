@@ -133,18 +133,18 @@ Bug fixes
 
 ### 11/25/2018(6 hours)
 Group meeting  
-Worked on Sprint 3 report
+Worked on Sprint 3 report  
 Worked on sprint 3 slides  
 Worked on Poster
 
 
 ### 12/03/2018(3 hours)
-Meet with group
+Meet with group  
 Published to playstore
 
 ### 12/05/2018(1.5 hours)
-Meet with group 
-Worked on lightning slides
-Went over plan for project day
+Meet with group  
+Worked on lightning slides  
+Went over plan for project day  
 
 # Total: 106.5 hours
