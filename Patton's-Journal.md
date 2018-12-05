@@ -127,4 +127,12 @@ Created methods for user sign in to sync trails
 Fixed user sync methods  
 Fixed firebase_auth bug on log in  
 
-# Total: 93 hours
+### 11/25/2018(3 hours)
+Bug fixes
+
+### 11/ /2018( hours)
+Group meeting  
+Worked on sprint 3 report
+Worked on spring 3 slides
+
+# Total: 96 hours
