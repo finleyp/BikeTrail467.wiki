@@ -139,4 +139,10 @@ Met with group to work on play store publishing and found a bug.
 ### 11/30/2018 (2.0 hours):
 Fixed all final known bugs, should be good to ship
 
-# Total: 119.8 hours
+### 12/3/2018 (2.0 hours):
+Met with group and published to the play store
+
+### 12/5/2018 (1.5 hours):
+Met with group to work on final presentation stuff
+
+# Total: 123.3 hours
