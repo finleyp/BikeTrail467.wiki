@@ -1,4 +1,4 @@
-# Journals
+## Journals
 [[Braedin's Journal]]  
 [[Patton's Journal]]  
 [[Sam's Journal]]
@@ -7,4 +7,7 @@
 [[Feasibility Study]]  
 [[Sprint One]]  
 [[Sprint Two]]  
-[[Sprint Three]]  
+[[Sprint Three]]
+## Media
+[[Lightning Slides]]  
+[[Poster]]
