@@ -1,1 +1,1 @@
-[[media/poster.png]]
+[[media/BikeTrailPoster.png]]
