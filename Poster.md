@@ -1,1 +1,1 @@
-[[BikeTrail6.pdf]]
+[[media/poster.png]]
