@@ -148,11 +148,11 @@ Worked on lightning slides
 Went over plan for project day  
 
 ### 12/10/2018(3 hours)
-Discord meeting with group
+Discord meeting with group  
 Wrote final report
 
 ### 12/11/2018(2 hours)
-Group meeting
+Group meeting  
 Created final video
 
 # Total: 111.5 hours
